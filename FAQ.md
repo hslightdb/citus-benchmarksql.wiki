@@ -1,0 +1,1 @@
+1、压测mysql和oceanbase的时候，TPS为0。类似如下：
